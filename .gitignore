@@ -1,0 +1,10 @@
+# Frontend
+Deployment_App_F/node_modules/
+Deployment_App_F/dist/
+Deployment_App_F/.angular/
+Deployment_App_F/.cache/
+
+# Backend (Spring Boot)
+Deployment-jobs-api/target/
+Deployment-jobs-api/*.iml
+Deployment-jobs-api/.idea/
